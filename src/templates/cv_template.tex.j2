@@ -21,7 +21,7 @@
 
 \pagestyle{empty}
 \setlength{\parindent}{0pt}
-\setlength{\parskip}{4pt}
+\setlength{\parskip}{2pt}
 
 %-------------------- Comandos personalizados --------------------
 \newcommand{\cvtitle}[1]{ %
@@ -33,7 +33,7 @@
   {\bfseries\normalsize\color{primary} #1 } \hfill {\small\color{gray} #3 }\\
   {\small\color{accent}\itshape #2 } \\
   {\small #4 }\par
-  \vspace{5pt}
+  \vspace{3pt}
 }
 
 \newcommand{\cveducation}[3]{ %
@@ -76,18 +76,18 @@
 \href{ {{ contact.linkedin }} }{LinkedIn}
 }
 
-{\color{accent}\hrule height 0.5pt}\vspace{16pt}
+{\color{accent}\hrule height 0.5pt}\vspace{10pt}
 
 % ==================== PERFIL ====================
 \cvtitle{ {{ headers.profile[lang] }} }
 {\normalsize {{ profile[lang] }} }
-\vspace{8pt}
+\vspace{5pt}
 
 % ==================== EXPERIENCIA ====================
 \cvtitle{ {{ headers.experience[lang] }} }
 
 {% for job in experience %}
-\cvexperience{ {{- job.title[lang] -}} }{ {{- job.company[lang] -}} }{ {{- job.period[lang] if job.period is mapping else job.period -}} }{ {{- job.highlights[lang] | join(' ') | replace('%', '\%') | replace('&', '\&') -}} }
+\cvexperience{ {{- job.title[lang] -}} }{ {{- job.company[lang] -}} }{ {{- job.period[lang] if job.period is mapping else job.period -}} }{ {{- job.highlights[lang] | join(' ') | replace('%', '\%') | replace('&', '\&') | md2tex -}} }
 {% endfor %}
 
 
@@ -108,17 +108,17 @@
 }
 \end{minipage}
 
-\vspace{8pt}
+\vspace{5pt}
 
 % ==================== HABILIDADES ====================
 \cvtitle{ {{ headers.skills[lang] }} }
 {\normalsize
 {% for skill in skills %}
-{{ skill.category[lang] | replace('**', '') | replace('&', '\&') }} {{ skill.content[lang] if skill.content is mapping else skill.content | replace('&', '\&') | replace('%', '\%') }} \\
+{{ skill.category[lang] | replace('**', '') | replace('&', '\&') }} {{ skill.content[lang] if skill.content is mapping else skill.content | replace('&', '\&') | replace('%', '\%') }}
 {% endfor %}
 }
 
-\vspace{8pt}
+\vspace{5pt}
 
 % ==================== IDIOMAS & PUBLICACIONES ====================
 \begin{minipage}[t]{0.48\textwidth}

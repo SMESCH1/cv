@@ -1,0 +1,10 @@
+% Compact spacing for the Pandoc (ATS) PDF of tailored variants, to fit 2 pages.
+% Pair with section_rules: false in the variant YAML (a rule under each heading replaces the --- separators).
+% Use together with disable_hyphens.tex: pandoc ... -H assets/disable_hyphens.tex -H assets/compact_layout.tex
+\usepackage{enumitem}
+\setlist{nosep}
+\usepackage{titlesec}
+\titleformat{\subsection}{\large\bfseries}{}{0pt}{}[{\vspace{1pt}\titlerule}]
+\titlespacing*{\subsection}{0pt}{10pt}{4pt}
+\titlespacing*{\subsubsection}{0pt}{6pt}{1pt}
+\pagestyle{empty}

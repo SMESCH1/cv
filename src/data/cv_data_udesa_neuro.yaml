@@ -1,0 +1,219 @@
+# Variante del CV para: Coordinador/a de la Maestría en Neurociencias Cognitivas (UdeSA + Fleni)
+# Generar con: python build_cv.py --data src/data/cv_data_udesa_neuro.yaml --suffix udesa
+
+contact:
+  name: Sebastián Mesch Henriques
+  email: lic.mesch@gmail.com
+  linkedin: https://linkedin.com/in/sebastian-mesch-henriques
+  github: https://github.com/SMESCH1
+  website: https://smesch1.github.io/
+  phone: (+54 9) 11 3757 2384
+  profile_image: foto-perfil.png
+  location:
+    en: CABA, Argentina
+    es: CABA, Argentina
+titles:
+  en: Academic Coordinator | Neuroscientist | Lecturer
+  es: Coordinador Académico | Neurocientífico | Docente
+headers:
+  profile:
+    en: Professional Profile
+    es: Perfil
+  experience:
+    en: Experience
+    es: Experiencia
+  education:
+    en: Education
+    es: Educación
+  publications:
+    en: Publications
+    es: Publicaciones
+  certifications:
+    en: Certifications
+    es: Certificaciones
+  skills:
+    en: Skills
+    es: Habilidades
+  languages:
+    en: Languages
+    es: Idiomas
+profile:
+  en: Psychologist focused on Cognitive and Computational Neuroscience; pursuing a Master's in AI (UdeSA). Academic Coordinator at Humai since 2022, university lecturer, and neuroimaging researcher.
+  es: Lic. en Psicología con orientación en Neurociencias Cognitivas y Computacionales; cursando la Maestría en IA (UdeSA). Coordinador Académico en Humai desde 2022, docente universitario e investigador en neuroimagen.
+experience:
+- id: humai
+  title:
+    en: Academic Coordinator
+    es: Coordinador Académico
+  company:
+    en: Humai
+    es: Humai
+  period: 2022 - Act.
+  highlights:
+    es:
+    - 'Gestión integral de programas de formación en IA: seguimiento académico-administrativo, acompañamiento a estudiantes y docentes, y apoyo a la Dirección.'
+    en:
+    - 'Comprehensive management of AI training programs: academic and administrative follow-up, student and faculty support, and support to leadership.'
+- id: docente_neuro_uca
+  title:
+    en: Lecturer, Computational Neuroscience
+    es: Docente de Neurociencias Computacionales
+  company:
+    en: Universidad Católica Argentina (UCA)
+    es: Universidad Católica Argentina (UCA)
+  period: 2026 - Act.
+  highlights:
+    en:
+    - Teach Computational Neuroscience (undergraduate), Behavioral Sciences program.
+    es:
+    - Dicto Neurociencias Computacionales (grado), carrera de Ciencias del Comportamiento.
+- id: lider_ia_tumo
+  title:
+    en: Generative AI Lead
+    es: Líder de IA Generativa
+  company:
+    en: TUMO
+    es: TUMO
+  period: 2026 - Act.
+  highlights:
+    en:
+    - Training on generative AI (LLMs, agents, RAG).
+    es:
+    - Capacitaciones en IA generativa (LLMs, agentes, RAG).
+- id: data_scientist_favaloro
+  title:
+    en: Data Analyst
+    es: Analista de Datos
+  company:
+    en: Universidad Favaloro
+    es: Universidad Favaloro
+  period: 2026 - Act.
+  highlights:
+    en:
+    - Data analysis for Vocational Guidance. *(Python, Power BI)*
+    es:
+    - Análisis de datos para Orientación Vocacional. *(Python, Power BI)*
+- id: docente_psico_social_favaloro
+  title:
+    en: Adjunct Lecturer, Social Psychology
+    es: Docente Adjunto de Psicología Social
+  company:
+    en: Universidad Favaloro
+    es: Universidad Favaloro
+  period: 2023 - 2025
+  highlights:
+    en:
+    - Undergraduate teaching of Social Psychology in the Psychology program.
+    es:
+    - Docencia de grado en Psicología Social, carrera de Psicología.
+- id: investigador_favaloro
+  title:
+    en: Associate Researcher
+    es: Investigador Asociado
+  company:
+    en: Universidad Favaloro
+    es: Universidad Favaloro
+  period: 2019 - 2023
+  highlights:
+    en:
+    - 'Cognitive neuroscience research: ML applied to neuroimaging (fMRI) and publications.'
+    es:
+    - 'Investigación en neurociencias cognitivas: ML aplicado a neuroimagen (fMRI) y publicaciones.'
+- id: qc_manager_further
+  title:
+    en: Quality Control Manager
+    es: Quality Control Manager
+  company:
+    en: Further Languages
+    es: Further Languages
+  period: 2020 - 2022
+  highlights:
+    en:
+    - Quality management of B2B training programs and KPIs.
+    es:
+    - Gestión de calidad de programas de formación B2B y KPIs.
+education:
+  primary:
+  - title:
+      en: '**Master''s in AI**'
+      es: '**Maestría en IA**'
+    institution:
+      en: UDESA
+      es: UDESA
+    period: 2025 - Act.
+  - title:
+      en: '**B.S. in Psychology**'
+      es: '**Lic. Psicología**'
+    institution:
+      en: Univ. Favaloro
+      es: Univ. Favaloro
+    period: 2018 - 2024
+  - title:
+      en: '**Data Science Certification**'
+      es: '**Data Scientist**'
+    institution:
+      en: Coder House
+      es: Coder House
+    period: 2022 - 2023
+certifications:
+- en: Certified AI Practitioner (AWS 2025)
+  es: Certified AI Practitioner (AWS 2025)
+- en: LLMs & Deep Learning (Humai 2025)
+  es: LLMs & Deep Learning (Humai 2025)
+- en: Data Science (Coder House 2023)
+  es: Data Science (Coder House 2023)
+- en: Big Data (Codo a Codo 2022)
+  es: Big Data (Codo a Codo 2022)
+publications:
+- text:
+    en: Psychology and Society (Scielo Brazil 2025)
+    es: Psicología y Sociedad (Scielo Brasil 2025)
+- text:
+    en: Systematic Review (Univ. Favaloro 2025)
+    es: Revisión Sistemática (Univ. Favaloro 2025)
+  url: https://www.psi.uba.ar/publicaciones/anuario/trabajos_completos/30/mesch.pdf
+- text:
+    en: Argentine Society for Research in Neurosciences (2024)
+    es: Soc. Argentina de Neurociencias (2024)
+skills:
+- category:
+    en: '**Academic Management:**'
+    es: '**Gestión Académica:**'
+  content:
+    en: Program coordination, student and faculty support, academic follow-up
+    es: Coordinación de programas, acompañamiento a estudiantes y docentes, seguimiento académico
+- category:
+    en: '**Neuroscience:**'
+    es: '**Neurociencias:**'
+  content:
+    en: Cognitive and computational neuroscience, neuroimaging (fMRI), research
+    es: Neurociencias cognitivas y computacionales, neuroimagen (fMRI), investigación
+- category:
+    en: '**Data & AI:**'
+    es: '**Datos e IA:**'
+  content: Python, SQL, Power BI, Machine Learning, LLMs
+- category:
+    en: '**Soft Skills:**'
+    es: '**Blandas:**'
+  content:
+    en: Leadership, Interdisciplinary Communication, Organization, Problem Solving
+    es: Liderazgo, Comunicación interdisciplinaria, Organización, Resolución de Problemas
+languages:
+- language:
+    en: '**Spanish**'
+    es: '**Español**'
+  level:
+    en: Native
+    es: Nativo
+- language:
+    en: '**English**'
+    es: '**Inglés**'
+  level:
+    en: C2 (CPE Cambridge)
+    es: C2 (CPE Cambridge)
+- language:
+    en: '**French**'
+    es: '**Francés**'
+  level:
+    en: Basic
+    es: Básico

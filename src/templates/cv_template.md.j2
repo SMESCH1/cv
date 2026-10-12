@@ -1,10 +1,29 @@
+{#- Optional keys for tailored variants (the base CV uses none of them):
+    section_order: section ids to render, in order (default: the base CV order below)
+    extra_sections: {id: {header: {lang}, entries: [job-like entries] | items: {lang: [bullets]}}}
+    education.primary[].details: {lang: [sub-bullets]} under an education entry
+    section_rules: false drops the --- separators (for compact layouts that style headings instead) -#}
+{% set order = section_order if section_order is defined else ['profile', 'experience', 'education', 'certifications', 'publications', 'skills', 'languages'] %}
+{% set extras = extra_sections if extra_sections is defined else {} %}
+{% set rule = '---' if section_rules is not defined or section_rules else '' %}
+{% macro render_jobs(jobs, lang) %}
+{% for job in jobs %}
+### {{ job.title[lang] }}
+**{{ job.company[lang] }}** | *{{ job.period[lang] if job.period is mapping else job.period }}*
+
+{% for hl in job.highlights[lang] %}
+*   {{ hl }}
+{% endfor %}
+
+{% endfor %}
+{% endmacro %}
 {% if contact.profile_image %}
 ```{=latex}
 \begin{tikzpicture}[remember picture, overlay]
   \node[anchor=north east, inner sep=0cm] at ($ (current page.north east) + (-0.75cm, -0.5cm) $) { %
     \begin{tikzpicture}
       \clip (0,0) circle (1.5cm);
-      \node[anchor=center] at (0,0) {\includegraphics[width=3cm, height=3cm]{ {{- root_dir -}} / {{- contact.profile_image -}} }};
+      \node[anchor=center] at (0,0) {\includegraphics[width=3cm, height=3cm]{"{{- root_dir | replace('\\', '/') -}}/{{- contact.profile_image -}}"}};
     \end{tikzpicture}
   };
 \end{tikzpicture}
@@ -15,44 +34,37 @@
 **{{ titles[lang] }}**
 
 {{ contact.email }} | [LinkedIn]({{ contact.linkedin }}) | [GitHub]({{ contact.github }}) | [Website]({{ contact.website }}) | {{ contact.phone }}
+{% for section in order %}
 
----
+{{ rule }}
 
+{% if section == 'profile' %}
 ## {{ headers.profile[lang] }}
 
 {{ profile[lang] }}
 
----
-
+{% elif section == 'experience' %}
 ## {{ headers.experience[lang] }}
 
-{% for job in experience %}
-### {{ job.title[lang] }}
-**{{ job.company[lang] }}** | *{{ job.period[lang] if job.period is mapping else job.period }}*
-
-{% for hl in job.highlights[lang] %}
-*   {{ hl }}
-{% endfor %}
-
-{% endfor %}
----
-
+{{ render_jobs(experience, lang) }}
+{% elif section == 'education' %}
 ## {{ headers.education[lang] }}
 
 {% for edu in education.primary %}
 *   {{ edu.title[lang] }} | {{ edu.institution[lang] }} ({{ edu.period[lang] if edu.period is mapping else edu.period }})
+{% for detail in (edu.details[lang] if edu.details else []) %}
+    *   {{ detail }}
+{% endfor %}
 {% endfor %}
 
----
-
+{% elif section == 'certifications' %}
 ## {{ headers.certifications[lang] }}
 
 {% for cert in certifications %}
 *   {{ cert[lang] }}
 {% endfor %}
 
----
-
+{% elif section == 'publications' %}
 ## {{ headers.publications[lang] }}
 
 {% for pub in publications %}
@@ -63,21 +75,34 @@
 {% endif %}
 {% endfor %}
 
----
-
+{% elif section == 'skills' %}
 ## {{ headers.skills[lang] }}
 
 {% for skill in skills %}
 *   {{ skill.category[lang] }} {{ skill.content[lang] if skill.content is mapping else skill.content }}
 {% endfor %}
 
----
-
+{% elif section == 'languages' %}
 ## {{ headers.languages[lang] }}
 
 {% for lang_item in languages %}
 *   {{ lang_item.language[lang] }} - {{ lang_item.level[lang] }}
 {% endfor %}
 
----
+{% elif section in extras %}
+{% set sec = extras[section] %}
+## {{ sec.header[lang] }}
+
+{% if sec.entries %}
+{{ render_jobs(sec.entries, lang) }}
+{% else %}
+{% for item in sec['items'][lang] %}
+*   {{ item }}
+{% endfor %}
+{% endif %}
+
+{% endif %}
+{% endfor %}
+
+{{ rule }}
 *{{ contact.location[lang] }}*

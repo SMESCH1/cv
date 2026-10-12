@@ -1,0 +1,160 @@
+# Variante del CV para: Medpace — Clinical Research Associate (All Levels), Buenos Aires
+# Aviso de Indeed (jk=369f4b87b2b8c449), postulación vía portal iCIMS de Medpace. Piden aplicar en inglés.
+# Solo inglés y solo el formato ATS (Pandoc). Generar con:
+#   python build_cv.py --data src/data/cv_data_medpace_cra.yaml --suffix medpace
+#   pandoc build/en/CV_Sebastian_Mesch_Henriques_EN-medpace.md -H assets/disable_hyphens.tex -H assets/compact_layout.tex -V geometry:margin=1in -o output/CV_Sebastian_Mesch_Henriques_EN-medpace.pdf
+#
+# Criterio: el aviso pide título en salud/ciencias, comunicación en español e inglés y buen manejo de
+# documentación; la experiencia en monitoreo clínico es "preferred" y ofrecen entrenamiento (PACE).
+# No se afirma experiencia en monitoreo clínico, GCP/ICH ni manejo de pacientes: no figura en el CV real.
+
+render:
+  formats: [md]
+  langs: [en]
+section_rules: false
+
+contact:
+  name: "Sebastián Mesch Henriques"
+  email: "lic.mesch@gmail.com"
+  linkedin: "https://linkedin.com/in/sebastian-mesch-henriques"
+  github: "https://github.com/SMESCH1"
+  website: "https://smesch1.github.io/"
+  phone: "(+54 9) 11 3757 2384"
+  location:
+    en: "Buenos Aires, Argentina · Available to travel within Argentina"
+
+titles:
+  en: "Psychologist (neuroscience track) | Clinical research & data background"
+
+headers:
+  profile:
+    en: "Profile"
+  education:
+    en: "Education"
+  publications:
+    en: "Publications & Presentations"
+  skills:
+    en: "Skills"
+  certifications:
+    en: "Certifications"
+  languages:
+    en: "Languages"
+
+section_order: [profile, education, research, documentation, other_experience, publications, skills, certifications, languages]
+
+profile:
+  en: "Psychologist (5-year Licenciatura, neuroscience track) and MSc in Artificial Intelligence candidate with a research background in cognitive neuroscience and neuroimaging. Associate Researcher at Universidad Favaloro (2019 – 2023), co-author of a peer-reviewed article and two systematic reviews. I am used to working from protocols, checking data and source documentation for accuracy, and writing clear reports for non-expert audiences. I have no hands-on clinical monitoring experience yet, and I am looking to join Medpace's PACE training program to build a career as a CRA. Fluent in English (C2, Cambridge CPE) and native in Spanish."
+
+education:
+  primary:
+    - title:
+        en: "**MSc in Artificial Intelligence** (in progress)"
+      institution:
+        en: "Universidad de San Andrés (UdeSA)"
+      period: "2025 – present"
+      details:
+        en:
+          - "Thesis in progress: biomarkers of autism (ASD) from resting-state fMRI functional connectivity (ABIDE I+II), developed with a cognitive neuroscience lab."
+    - title:
+        en: "**Licenciatura in Psychology**, neuroscience track (5-year undergraduate degree)"
+      institution:
+        en: "Universidad Favaloro"
+      period: "2018 – 2024"
+
+extra_sections:
+  research:
+    header:
+      en: "Research Experience"
+    entries:
+      - title:
+          en: "Associate Researcher"
+        company:
+          en: "Universidad Favaloro, Faculty of Human and Behavioral Sciences"
+        period: "2019 – 2023"
+        highlights:
+          en:
+            - "Literature reviews, research methodology and statistical analysis for indexed scientific publications."
+            - "Built data pipelines and machine-learning models for neuroimaging (fMRI). *(Python, scikit-learn)*"
+      - title:
+          en: "Undergraduate Thesis Advisor"
+        company:
+          en: "Universidad Favaloro, Psychology program"
+        period: "2026 – present"
+        highlights:
+          en:
+            - "Supervise two undergraduate Psychology theses, reviewing research design and drafts."
+      - title:
+          en: "Researcher"
+        company:
+          en: "Inter-American Development Bank (IDB)"
+        period: "2019 – 2020"
+        highlights:
+          en:
+            - "Literature search and data analysis on housing and informality."
+
+  documentation:
+    header:
+      en: "Documentation, Quality & Communication"
+    items:
+      en:
+        - "**Quality Control Manager**, Further Languages (2020 – 2022): reviewed the final quality of B2B training programs, tracked KPIs in dashboards and automated data reporting."
+        - "Verify academic citations and trace each claim to the exact passage of its source, flagging statements that are misattributed or unsupported."
+        - "Prepare written reports and summaries of findings for non-expert audiences in university courses and professional workshops."
+        - "Teach at university level (Universidad Católica Argentina, Universidad Favaloro) and run training for professionals at Humai (Academic Coordinator, 2022 – present)."
+
+  other_experience:
+    header:
+      en: "Additional Experience"
+    items:
+      en:
+        - "**Academic Coordinator**, Humai (2022 – present): design and teach courses on AI applied to psychology and neuroscience."
+        - "**Lecturer, Computational Neuroscience**, Universidad Católica Argentina (2026 – present)."
+        - "**Data Analyst (freelance)**, Universidad Favaloro, Vocational and Occupational Guidance Department (2026 – present): Python, Pandas, Power BI."
+
+publications:
+  - text:
+      en: "*Fake news: Cognitive effects in complex decision-making and political polarization — insights from Argentina.* Psicologia & Sociedade (SciELO Brazil), 2025. Peer-reviewed original article (co-author)."
+  - text:
+      en: "Systematic review on health social marketing for COVID-19 prevention. Universidad Favaloro, 2025."
+  - text:
+      en: "Systematic review on bipolar disorder. Universidad Favaloro, 2025."
+  - text:
+      en: "Oral presentation, Congress of the Argentine Society for Research in Neuroscience (SAN), 2024."
+  - text:
+      en: "Poster, New Frontiers in Neuroscience symposium, INECO Foundation, Buenos Aires, 2024."
+
+skills:
+  - category:
+      en: "**Research:**"
+    content:
+      en: "research methodology, systematic and narrative literature review, statistical analysis, scientific writing"
+  - category:
+      en: "**Neuroscience:**"
+    content:
+      en: "cognitive neuroscience, neuroimaging (fMRI, EEG; FSL)"
+  - category:
+      en: "**Data:**"
+    content:
+      en: "Python (Pandas, scikit-learn), SQL, Power BI, Excel, Git"
+  - category:
+      en: "**Communication:**"
+    content:
+      en: "reports and written summaries in English and Spanish, university teaching, working with interdisciplinary teams"
+
+certifications:
+  - en: "AWS Certified AI Practitioner (2025)"
+  - en: "Data Science, Coder House (2023)"
+
+languages:
+  - language:
+      en: "**Spanish**"
+    level:
+      en: "Native"
+  - language:
+      en: "**English**"
+    level:
+      en: "C2 (Cambridge CPE)"
+  - language:
+      en: "**French**"
+    level:
+      en: "Basic"

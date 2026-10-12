@@ -6,12 +6,12 @@ recipient:
   es: "Equipo de Selección"
 
 company:
-  en: "World Bank Group"
-  es: "[Nombre de la Empresa]"
+  en: "AvantStay"
+  es: "AvantStay"
 
 position:
-  en: "Local Field Coordinator"
-  es: "[Nombre de la Posición]"
+  en: "AI Engineer"
+  es: "AI Engineer"
 
 date:
   en: "\\today"
@@ -20,17 +20,14 @@ date:
 
 paragraphs:
   en:
-#    - "I am writing to express my strong interest in the **{{ position.en }}** position at **{{ company.en }}**. As an AI Engineer and Data Scientist with a background in Neurosciences, I specialize in building LLM architectures, Machine Learning solutions, and automating data pipelines."
-#    - "In my recent roles as an Academic Coordinator and AI Mentor, I have successfully led technical teams and automated complex data workflows. I thrive in environments that require interdisciplinary problem-solving and the scalable application of artificial intelligence. I am confident that my technical expertise, combined with my leadership skills and critical thinking, will allow me to make a meaningful impact at your team."
-#    - "I have attached my resume for your review. I would welcome the opportunity to schedule an interview to discuss how my skills and experiences align with your team's current goals."
-    - "As a researcher in Cognitive Neuroscience, I specialize in applying a behavioral science lens to understand the deeper motivations, habits, and social norms that drive human decision-making. "
-    - "In my recent roles as an Academic Coordinator and Neuroscience Mentor at Humai, I have successfully led teams of professionals. I thrive in environments that require interdisciplinary problem-solving. I am confident that my expertise, combined with my leadership skills and critical thinking, will allow me to make a meaningful impact at your team."
-    - "I have attached my resume for your review. I would welcome the opportunity to schedule an interview to discuss how my skills and experiences align with your team's current goals."
+    - "I am writing to express my strong interest in the **{{ position.en }}** position at **{{ company.en }}**. With a solid technical foundation from my Master's in AI, a background in Cognitive Neuroscience, and experience as an AI Mentor at Humai, I offer a unique perspective on designing cognitive architectures, autonomous agents, and human-in-the-loop systems. I am particularly excited by AvantStay’s achievements in deploying production agents for lead qualification, CX, and infrastructure monitoring, as well as your work with custom Model Context Protocol (MCP) servers."
+    - "Through my academic and mentoring experience, I have designed and deployed agentic workflows and RAG pipelines using frameworks like LangGraph and Claude. I am deeply familiar with the challenges of production LLM systems, including establishing rigorous evals, shaping retrieval contexts, logging agent traces, and managing non-determinism in critical workflows. My software engineering foundation is built on solid database design, SQL, Python, and cloud services (holding an AWS Certified AI Practitioner certification). I am eager to leverage this background to build robust tooling and API patterns that enable your team to deploy reliable, high-uptime agents faster."
+    - "I bring strong product instincts and communication skills, developed through years of leading academic teams at Humai and managing B2B client relations. I excel at translating high-level business needs into concrete, actionable technical requirements after a single stakeholder session. Thriving in remote, flat, and talent-dense teams, I would love to contribute to the agentic evolution of AvantStay’s core products. Thank you for your time and consideration; I look forward to discussing how my background aligns with your engineering goals."
 
   es:
-    - "Les escribo con gran entusiasmo para presentar mi candidatura a la posición de **{{ position.es }}** en **{{ company.es }}**. Como Ingeniero en Inteligencia Artificial y Data Scientist con formación de base en Neurociencias, me especializo en el desarrollo de arquitecturas con LLMs, Machine Learning y automatización de datos."
-    - "En mi experiencia reciente como Coordinador Académico y Mentor en IA, he liderado equipos técnicos y automatizado pipelines de datos complejos. Disfruto especialmente de los desafíos que requieren una resolución interdisciplinaria y la aplicación de la inteligencia artificial para escalar soluciones. Creo que mi perfil técnico, combinado con mi capacidad de liderazgo y pensamiento crítico, puede aportar mucho valor a los objetivos de su equipo."
-    - "Adjunto a esta carta mi currículum vitae para que puedan conocer más sobre mi trayectoria. Estaría encantado de tener una breve reunión o entrevista para conversar sobre cómo mi perfil puede alinearse con las necesidades actuales de la empresa."
+    - "Les escribo para expresar mi gran interés en la posición de **{{ position.es }}** en **{{ company.es }}**. Con una sólida base técnica gracias a mi Maestría en IA, una formación de base en Neurociencia Cognitiva y mi experiencia como Mentor en IA en Humai, ofrezco una perspectiva única para diseñar arquitecturas cognitivas, agentes autónomos y sistemas human-in-the-loop. Me entusiasman especialmente los logros de AvantStay al poner en producción agentes de IA para calificación de leads, CX y monitoreo de infraestructura, así como su desarrollo de servidores Model Context Protocol (MCP) personalizados."
+    - "A lo largo de mi trayectoria académica y como mentor, he diseñado e implementado flujos de agentes y pipelines de RAG utilizando frameworks como LangGraph y Claude. Comprendo en profundidad los desafíos de los sistemas de LLMs en producción, incluyendo la definición de evaluaciones (evals) rigurosas, el diseño del contexto de recuperación, el registro de trazas de agentes y la gestión del no-determinismo en flujos críticos. Mi base en ingeniería de software incluye diseño de bases de datos, SQL, Python y servicios en la nube (siendo AWS Certified AI Practitioner). Me entusiasma aplicar esta experiencia para construir patrones de API y herramientas que permitan a su equipo desplegar agentes estables y veloces."
+    - "Aporto sólidos instintos de producto y habilidades de comunicación, desarrollados liderando equipos académicos en Humai y gestionando relaciones B2B. Me destaco por traducir necesidades de negocio en requerimientos técnicos concretos y ejecutables tras alineaciones breves con los stakeholders. Adaptándome con facilidad a equipos remotos, planos y de alto talento, me encantaría contribuir a la evolución de los productos de AvantStay. Agradezco su tiempo y consideración, y quedo a disposición para conversar sobre cómo mi perfil puede sumarse a sus objetivos de ingeniería."
 
 closing:
   en: "Sincerely,"

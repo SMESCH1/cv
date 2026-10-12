@@ -52,6 +52,18 @@ Si deseas generar tus PDFs en tu propia computadora rápidamente sin esperar a l
 
 ---
 
+## 🎯 Variantes por aviso
+
+Cada aviso puede tener su propio YAML en `src/data/` (ej. `cv_data_sme_micro1.yaml`), que se renderiza con `python build_cv.py --data <yaml> --suffix <nombre>` sin tocar el CV base. Los comandos exactos van en el encabezado de cada YAML. Claves opcionales que solo usan las variantes (salvo `render`, solo las entiende la plantilla Markdown/ATS; la de LaTeX las ignora):
+
+- `render: {formats: [md], langs: [en]}`: genera solo lo que se pide (p. ej. solo el Markdown/ATS en inglés).
+- `section_order`: orden de las secciones; acepta las estándar y las de `extra_sections`.
+- `extra_sections`: secciones nuevas, con `entries` (como experiencia) o `items` (viñetas).
+- `education.primary[].details`: viñetas debajo de un título (p. ej. el tema de tesis).
+- `section_rules: false`: quita los `---`; se usa con `-H assets/compact_layout.tex` para que el PDF Pandoc entre en 2 páginas.
+
+---
+
 ## 📁 Archivos Generados (`output/`)
 
 Tras una compilación exitosa, la carpeta `output/` contendrá:

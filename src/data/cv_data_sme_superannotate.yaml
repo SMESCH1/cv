@@ -1,0 +1,196 @@
+# Variante del CV para: SuperAnnotate / SME Careers — Neuroscience QA Lead (AI training, contrato remoto)
+# Más orientada a QA y revisión que la variante micro1 (cv_data_sme_micro1.yaml).
+# Aviso recibido vía YO HR Consultancy (mail del 2026-10-08).
+# Solo inglés y solo el formato ATS (Pandoc). Generar con:
+#   python build_cv.py --data src/data/cv_data_sme_superannotate.yaml --suffix sme
+#   pandoc build/en/CV_Sebastian_Mesch_Henriques_EN-sme.md -H assets/disable_hyphens.tex -H assets/compact_layout.tex -V geometry:margin=1in -o output/CV_Sebastian_Mesch_Henriques_EN-sme.pdf
+
+render:
+  formats: [md]
+  langs: [en]
+section_rules: false
+
+contact:
+  name: "Sebastián Mesch Henriques"
+  email: "lic.mesch@gmail.com"
+  linkedin: "https://linkedin.com/in/sebastian-mesch-henriques"
+  github: "https://github.com/SMESCH1"
+  website: "https://smesch1.github.io/"
+  phone: "(+54 9) 11 3757 2384"
+  location:
+    en: "Buenos Aires, Argentina (UTC-3) · Open to remote contract work"
+
+titles:
+  en: "Psychologist (neuroscience track) & AI educator — scientific QA, LLM evaluation"
+
+headers:
+  profile:
+    en: "Profile"
+  education:
+    en: "Education"
+  publications:
+    en: "Publications & Presentations"
+  skills:
+    en: "Skills"
+  certifications:
+    en: "Certifications"
+  languages:
+    en: "Languages"
+
+section_order: [profile, education, research, teaching, review, other_experience, publications, skills, certifications, languages]
+
+profile:
+  en: "Psychologist (5-year Licenciatura, neuroscience track) and MSc in AI candidate, with a thesis on deep learning (GNNs, CNNs) for autism biomarker detection from resting-state fMRI. Much of my work is checking scientific claims: literature and systematic reviews, citation verification, accuracy audits of popular-science articles, and teaching students to catch hallucinations, fabricated citations and flawed reasoning in LLM outputs. I have owned quality processes (Quality Control Manager, Further Languages), coordinate AI training programs (Academic Coordinator, Humai) and teach Computational Neuroscience at university level. I know the neuroscience, and I know how models fail: I bring scientific rigor to reviewing model outputs and annotations for accuracy, consistency and scientific integrity, and to explaining what is wrong and why."
+
+education:
+  primary:
+    - title:
+        en: "**MSc in Artificial Intelligence** (in progress)"
+      institution:
+        en: "Universidad de San Andrés (UdeSA)"
+      period: "2025 – present"
+      details:
+        en:
+          - "Thesis in progress: deep learning (GNNs, CNNs) for autism (ASD) biomarker detection from resting-state fMRI functional connectivity of language networks (ABIDE I+II)."
+    - title:
+        en: "**Licenciatura in Psychology**, neuroscience track (5-year undergraduate degree)"
+      institution:
+        en: "Universidad Favaloro"
+      period: "2018 – 2024"
+
+extra_sections:
+  research:
+    header:
+      en: "Research Experience"
+    entries:
+      - title:
+          en: "Undergraduate Thesis Advisor"
+        company:
+          en: "Universidad Favaloro, Psychology program"
+        period: "2026 – present"
+        highlights:
+          en:
+            - "Supervise two undergraduate Psychology theses, reviewing research design and drafts."
+      - title:
+          en: "Associate Researcher"
+        company:
+          en: "Universidad Favaloro, Faculty of Human and Behavioral Sciences"
+        period: "2019 – 2023"
+        highlights:
+          en:
+            - "Literature reviews, research methodology and statistical analysis for indexed scientific publications."
+            - "Built data pipelines and machine-learning models for neuroimaging (fMRI). *(Python, scikit-learn)*"
+
+  teaching:
+    header:
+      en: "Teaching & AI Education"
+    entries:
+      - title:
+          en: "Academic Coordinator"
+        company:
+          en: "Humai"
+        period: "2022 – present"
+        highlights:
+          en:
+            - "Coordinate AI training programs end to end: academic follow-up and support for students and instructors."
+            - "Design and teach courses on large language models (LLMs), prompt engineering and agentic systems."
+            - "Teach students to spot hallucinations, fabricated citations and flawed reasoning in LLM outputs."
+      - title:
+          en: "Lecturer, Computational Neuroscience"
+        company:
+          en: "Universidad Católica Argentina (UCA)"
+        period: "2026 – present"
+        highlights:
+          en:
+            - "Teach the undergraduate Computational Neuroscience course in the Behavioral Sciences program."
+      - title:
+          en: "Generative AI Lead"
+        company:
+          en: "TUMO"
+        period: "2026 – present"
+        highlights:
+          en:
+            - "Lead training on LLMs, AI agents, prompting and RAG."
+      - title:
+          en: "Guest Instructor, AI in Psychology and Mental Health"
+        company:
+          en: "Universidad Católica de Cuyo (UCCuyo); Fundación Foro"
+        period: "2025"
+        highlights:
+          en:
+            - "Taught an AI in Psychology course (UCCuyo) and a workshop on AI tools for mental health professionals (Fundación Foro)."
+      - title:
+          en: "Adjunct Lecturer, Social Psychology"
+        company:
+          en: "Universidad Favaloro"
+        period: "2023 – 2025"
+        highlights:
+          en:
+            - "Undergraduate Social Psychology course in the Psychology program."
+
+  review:
+    header:
+      en: "Scientific Review & Quality Assurance"
+    items:
+      en:
+        - "Verify academic citations and audit popular-science articles for scientific accuracy (Humai, Universidad Favaloro research, MSc thesis)."
+        - "Trace each claim to the exact page or passage of its source, and flag claims that are misattributed, overstated or unsupported."
+        - "Literature review and evidence synthesis: two systematic reviews (2025) and literature reviews for peer-reviewed publications."
+        - "Explain errors and technical concepts (neuroscience, machine learning, LLMs) clearly to non-expert audiences in courses, workshops and AI training."
+
+  other_experience:
+    header:
+      en: "Additional Experience"
+    items:
+      en:
+        - "**Data Analyst (freelance)**, Universidad Favaloro, Vocational and Occupational Guidance Department (2026 – present): data analysis with Python, Pandas and Power BI."
+        - "**Quality Control Manager**, Further Languages (2020 – 2022): owned final quality of B2B training programs, led the accounts team, automated quality-report data flows and built KPI dashboards."
+
+publications:
+  - text:
+      en: "*Fake news: Cognitive effects in complex decision-making and political polarization — insights from Argentina.* Psicologia & Sociedade (SciELO Brazil), 2025. Peer-reviewed original article (co-author)."
+  - text:
+      en: "Systematic review on health social marketing for COVID-19 prevention. Universidad Favaloro, 2025."
+  - text:
+      en: "Systematic review on bipolar disorder. Universidad Favaloro, 2025."
+  - text:
+      en: "Oral presentation, Congress of the Argentine Society for Research in Neuroscience (SAN), 2024."
+  - text:
+      en: "Poster, New Frontiers in Neuroscience symposium, INECO Foundation, Buenos Aires, 2024."
+
+skills:
+  - category:
+      en: "**Neuroscience:**"
+    content:
+      en: "cognitive and computational neuroscience, neuroimaging (fMRI, EEG; FSL), research methods and statistical analysis"
+  - category:
+      en: "**AI evaluation:**"
+    content:
+      en: "LLM output evaluation (hallucinations, fabricated citations, flawed reasoning), prompt engineering, agentic systems, RAG"
+  - category:
+      en: "**Programming:**"
+    content:
+      en: "Python (Pandas, PyTorch, scikit-learn), SQL, Git/GitHub"
+  - category:
+      en: "**Communication:**"
+    content:
+      en: "scientific writing, university teaching, explaining complex concepts to non-experts"
+
+certifications:
+  - en: "AWS Certified AI Practitioner (2025)"
+  - en: "Deep Learning School, FCEN-UBA (2025)"
+  - en: "Large Language Models, Humai (2025)"
+
+languages:
+  - language:
+      en: "**Spanish**"
+    level:
+      en: "Native"
+  - language:
+      en: "**English**"
+    level:
+      en: "C2 (Cambridge CPE)"
+  - language:
+      en: "**French**"
+    level:
+      en: "Basic"

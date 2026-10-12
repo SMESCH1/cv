@@ -42,6 +42,20 @@ profile:
   es: "Ingeniero en IA con background en Neurociencias. Especialista en arquitecturas con LLMs, ML/DL y automatización de datos. Experiencia en liderazgo técnico, educación y research científico."
 
 experience:
+  - id: "lider_ia_tumo"
+    title:
+      en: "Generative AI Lead"
+      es: "Líder de IA Generativa"
+    company:
+      en: "TUMO"
+      es: "TUMO"
+    period: "2026 - Act."
+    highlights:
+      en:
+        - "Training on LLMs, agents, prompting, and RAG."
+      es:
+        - "Capacitación sobre LLMs, agentes, prompting y RAG."
+
   - id: "data_scientist_favaloro"
     title:
       en: "Data Scientist"
@@ -56,33 +70,33 @@ experience:
       es:
         - "Análisis de datos para Orientación Vocacional. *(Stack: Python, Pandas, Power BI)*"
 
-  - id: "mentor_ia_humai"
+  - id: "humai"
     title:
-      en: "AI Mentor"
-      es: "Mentor en IA"
+      en: "AI Mentor / Academic Coordinator"
+      es: "Mentor IA / Coordinador Académico"
     company:
       en: "Humai"
       es: "Humai"
+    period: "2022 - Act."
+    highlights:
+      en:
+        - "Team leadership, data pipeline automation, and technical mentoring in AI/ML. *(Stack: Python, SQL)*"
+      es:
+        - "Liderazgo de equipo, automatización de pipelines de datos y mentoría técnica en IA/ML. *(Stack: Python, SQL)*"
+
+  - id: "docente_neuro_uca"
+    title:
+      en: "Lecturer, Computational Neuroscience"
+      es: "Docente de Neurociencias Computacionales"
+    company:
+      en: "Universidad Católica Argentina (UCA)"
+      es: "Universidad Católica Argentina (UCA)"
     period: "2026 - Act."
     highlights:
       en:
-        - "Technical guidance in AI and Neurosciences, focused on applied ML/DL projects."
+        - "Teach the undergraduate Computational Neuroscience course in the Behavioral Sciences program."
       es:
-        - "Guía técnica en IA y Neurociencias, enfocado en proyectos aplicados de ML/DL."
-
-  - id: "coordinador_humai"
-    title:
-      en: "Academic Coordinator"
-      es: "Coordinador Académico"
-    company:
-      en: "Humai"
-      es: "Humai"
-    period: "2022 - 2026"
-    highlights:
-      en:
-        - "Team leadership and data pipeline automation, reducing reporting times. *(Stack: Python, SQL)*"
-      es:
-        - "Liderazgo de equipo y automatización de pipelines de datos, reduciendo tiempos de reporte. *(Stack: Python, SQL)*"
+        - "Dicto la materia Neurociencias Computacionales (grado), carrera de Ciencias del Comportamiento."
 
   - id: "qc_manager_further"
     title:
@@ -187,7 +201,7 @@ skills:
   - category:
       en: "**Dev & Ops:**"
       es: "**Dev & Ops:**"
-    content: "Git, GitHub, Docker, Airflow, dbt, HTML/CSS"
+    content: "Git, GitHub, Docker, Airflow, dbt, UiPath, HTML/CSS"
   - category:
       en: "**AI:**"
       es: "**IA:**"
