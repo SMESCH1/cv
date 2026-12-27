@@ -1,0 +1,171 @@
+# Variante del CV para: IQVIA — Client Billing & Reporting Junior Analyst (R1566076) y Maintenance Associate (R1573247)
+# Portal: Workday (iqvia.wd1.myworkdayjobs.com). Inglés, formato ATS. Generar con:
+#   python build_cv.py --data src/data/cv_data_iqvia_ops.yaml --suffix iqvia-ops
+# Criterio: no se afirma experiencia en ensayos clínicos, GCP, validación lingüística, eCOA, facturación ni Excel
+# avanzado: no figura en el CV real. La maestría va con la tesis en curso.
+
+render:
+  formats:
+  - md
+  langs:
+  - en
+section_rules: false
+contact:
+  name: Sebastián Mesch Henriques
+  email: lic.mesch@gmail.com
+  linkedin: https://linkedin.com/in/sebastian-mesch-henriques
+  github: https://github.com/SMESCH1
+  website: https://smesch1.github.io/
+  phone: (+54 9) 11 3757 2384
+  location:
+    en: Buenos Aires, Argentina
+titles:
+  en: Psychologist (neuroscience track) | Reporting, data quality and coordination
+headers:
+  profile:
+    en: Profile
+  education:
+    en: Education
+  publications:
+    en: Publications & Presentations
+  skills:
+    en: Skills
+  certifications:
+    en: Certifications
+  languages:
+    en: Languages
+section_order:
+- profile
+- ops
+- research
+- education
+- publications
+- teaching
+- skills
+- certifications
+- languages
+profile:
+  en: Psychologist (5-year Licenciatura, neuroscience track) with experience in reporting, data analysis and quality control for client-facing teams. I have built KPI dashboards, automated quality reports and delivered results to non-technical audiences, and I have a research background in neuroscience since 2019. I am looking to move into the clinical research industry. Fluent in English (C2, Cambridge CPE) and native in Spanish.
+extra_sections:
+  ops:
+    header:
+      en: Professional Experience
+    entries:
+    - title:
+        en: Data Analyst (freelance), graduate outcomes
+      company:
+        en: Universidad Favaloro, Vocational and Occupational Guidance Department
+      period: 2026 – present
+      highlights:
+        en:
+        - Process and analyze graduate survey data and deliver results to university authorities through a dashboard and a written report. *(Python, Pandas, Power BI)*
+    - title:
+        en: Academic Coordinator; AI & Neuroscience Mentor
+      company:
+        en: Humai (AI education company)
+      period: 2022 – 2026
+      highlights:
+        en:
+        - Coordinated training projects for client companies across several stakeholders, from proposal to follow-up.
+        - Drafted a post-course assessment (54 respondents) and used the results in a proposal for the next phase.
+    - title:
+        en: Quality Control Manager
+      company:
+        en: Further Languages (language training company)
+      period: 2020 – 2022
+      highlights:
+        en:
+        - Reviewed the final quality of B2B training programs and led the accounts team.
+        - Built KPI dashboards and automated the data flows behind quality reports.
+  research:
+    header:
+      en: Research Experience
+    entries:
+    - title:
+        en: Undergraduate Thesis Advisor
+      company:
+        en: Universidad Favaloro, Psychology program
+      period: 2026 – present
+      highlights:
+        en:
+        - Supervise two theses on how patterns of generative AI use (cognitive scaffolding vs. over-reliance) relate to academic self-efficacy.
+    - title:
+        en: Associate Researcher
+      company:
+        en: Universidad Favaloro, Faculty of Human and Behavioral Sciences
+      period: 2019 – 2023
+      highlights:
+        en:
+        - Literature reviews, research methodology and statistical analysis for indexed publications.
+        - Data pipelines and machine-learning models for neuroimaging (fMRI). *(Python, scikit-learn)*
+    - title:
+        en: Researcher
+      company:
+        en: Inter-American Development Bank (IDB)
+      period: 2019 – 2020
+      highlights:
+        en:
+        - Literature search and data analysis on housing and informality.
+  teaching:
+    header:
+      en: Teaching
+    items:
+      en:
+      - '**Workshop Leader, Generative AI**, TUMO Buenos Aires (2026 – present).'
+      - '**Lecturer, Computational Neuroscience**, Universidad Católica Argentina (2026 – present).'
+      - '**Adjunct Lecturer, Social Psychology**, Universidad Favaloro (2023 – 2025).'
+education:
+  primary:
+  - title:
+      en: '**MSc in Artificial Intelligence** (coursework completed, thesis in progress)'
+    institution:
+      en: Universidad de San Andrés (UdeSA)
+    period: 2025 – present
+    details:
+      en:
+      - 'Thesis: resting-state functional connectivity of language networks in autism (ABIDE I+II), with held-out data reserved for the final test.'
+  - title:
+      en: '**Licenciatura in Psychology**, neuroscience track (5-year degree)'
+    institution:
+      en: Universidad Favaloro
+    period: 2018 – 2024
+publications:
+- text:
+    en: '*Fake news'' cognitive effects in complex decision-making and political polarization: insights from Argentina.* Psicologia & Sociedade, 37, 2025. Peer-reviewed review article (co-author).'
+  url: https://doi.org/10.1590/1807-0310/2025v37288378
+- text:
+    en: Poster on health social marketing for COVID-19 prevention. Universidad de Buenos Aires (UBA) research congress, 2021 (co-author).
+  url: https://www.aacademica.org/000-012/330
+- text:
+    en: Narrative review on bipolar disorder. Anuario de Investigaciones, UBA, vol. XXX, pp. 377-386 (first author).
+- text:
+    en: Oral presentation, Congress of the Argentine Society for Research in Neuroscience (SAN), 2024.
+skills:
+- category:
+    en: '**Reporting & data:**'
+  content:
+    en: Power BI, Excel, SQL, Python (Pandas, scikit-learn), data cleaning and validation
+- category:
+    en: '**Coordination:**'
+  content:
+    en: client communication, tracking of parallel projects, documentation
+- category:
+    en: '**Research:**'
+  content:
+    en: research methodology, literature review, statistical analysis, scientific writing
+certifications:
+- en: AWS Certified AI Practitioner (2025)
+- en: Data Science, Coder House (2023)
+languages:
+- language:
+    en: '**Spanish**'
+  level:
+    en: Native
+- language:
+    en: '**English**'
+  level:
+    en: C2 (Cambridge CPE)
+- language:
+    en: '**French**'
+  level:
+    en: Basic
