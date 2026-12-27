@@ -1,0 +1,188 @@
+# Variante del CV para: Behavieural (Toronto, remoto) — Behavioral Scientist (contractor) y AI consultant bench
+# Aviso: https://behavieural.com/careers. Se aplica por email, en inglés.
+# Solo inglés y solo el formato ATS (Markdown/Pandoc). Generar con:
+#   python build_cv.py --data src/data/cv_data_behavieural.yaml --suffix behavieural
+#   PDF: se generó con pandoc a HTML y Chromium (sin LaTeX en el contenedor); con LaTeX, el comando pandoc de siempre
+#
+# Criterio: el aviso premia separar evidencia de afirmación. No se afirma experiencia en experimentos de campo
+# ni en intervenciones propias: no figura en el CV real. El artículo de fake news es una revisión; el de
+# bipolaridad es una revisión narrativa y el de COVID-19 un póster. La maestría va con la tesis en curso.
+
+render:
+  formats: [md]
+  langs: [en]
+section_rules: false
+
+contact:
+  name: "Sebastián Mesch Henriques"
+  email: "lic.mesch@gmail.com"
+  linkedin: "https://linkedin.com/in/sebastian-mesch-henriques"
+  github: "https://github.com/SMESCH1"
+  website: "https://smesch1.github.io/"
+  phone: "(+54 9) 11 3757 2384"
+  location:
+    en: "Buenos Aires, Argentina (UTC-3) · Remote"
+
+titles:
+  en: "Psychologist (neuroscience track) | Human-AI behavior, evaluation and data analysis"
+
+headers:
+  profile:
+    en: "Profile"
+  education:
+    en: "Education"
+  publications:
+    en: "Publications & Presentations"
+  skills:
+    en: "Skills"
+  certifications:
+    en: "Certifications"
+  languages:
+    en: "Languages"
+
+section_order: [profile, applied, research, education, publications, other_experience, skills, certifications, languages]
+
+profile:
+  en: "Psychologist (5-year Licenciatura, neuroscience track) and MSc in Artificial Intelligence candidate (coursework completed) working on how people actually use AI: what they delegate, when they over-rely, and what training changes. I combine research experience since 2019 (cognitive neuroscience, evidence synthesis, quantitative analysis in Python) with hands-on delivery of AI training and evaluation in organizations. Fluent in English (C2, Cambridge CPE) and native in Spanish. Based in Buenos Aires (UTC-3)."
+
+extra_sections:
+  applied:
+    header:
+      en: "Applied Work: AI Adoption, Training & Evaluation"
+    entries:
+      - title:
+          en: "Academic Coordinator; AI & Neuroscience Mentor"
+        company:
+          en: "Humai (AI education company)"
+        period: "2022 – 2026"
+        highlights:
+          en:
+            - "Coordinated an AI training program for an insurance company and drafted its post-course evaluation (54 respondents: knowledge, skills, interests, project ideas); used the results to propose role-based learning tracks for the second phase."
+            - "Wrote training proposals for client companies and delivered the training to their teams and managers."
+            - "Designed and taught courses on LLMs, prompting and AI agents for professionals, and coordinated students and instructors."
+            - "Designed a patient-simulator tool for psychology courses."
+      - title:
+          en: "Workshop Leader, Generative AI"
+        company:
+          en: "TUMO Buenos Aires"
+        period: "2026 – present"
+        highlights:
+          en:
+            - "Lead workshops on LLMs, AI agents, prompting and RAG."
+      - title:
+          en: "Guest Instructor, AI in Psychology, Mental Health and Disability"
+        company:
+          en: "Universidad Católica de Cuyo; Fundación Foro; Fundación QUALIS"
+        period: "2025 – 2026"
+        highlights:
+          en:
+            - "Taught AI courses and workshops for psychology students and health professionals."
+  research:
+    header:
+      en: "Research Experience"
+    entries:
+      - title:
+          en: "Undergraduate Thesis Advisor"
+        company:
+          en: "Universidad Favaloro, Psychology program"
+        period: "2026 – present"
+        highlights:
+          en:
+            - "Supervise two theses on how patterns of generative AI use (cognitive scaffolding vs. over-reliance) relate to academic self-efficacy."
+      - title:
+          en: "Data Analyst (freelance), graduate outcomes"
+        company:
+          en: "Universidad Favaloro, Vocational and Occupational Guidance Department"
+        period: "2026 – present"
+        highlights:
+          en:
+            - "Analyze graduate surveys (PCA, clustering, random forests) and report results to university authorities through a dashboard and written report. *(Python, Pandas, Power BI)*"
+      - title:
+          en: "Associate Researcher"
+        company:
+          en: "Universidad Favaloro, Faculty of Human and Behavioral Sciences"
+        period: "2019 – 2023"
+        highlights:
+          en:
+            - "Literature reviews, research methodology and statistical analysis for indexed publications."
+            - "Data pipelines and machine-learning models for neuroimaging (fMRI). *(Python, scikit-learn)*"
+      - title:
+          en: "Researcher"
+        company:
+          en: "Inter-American Development Bank (IDB)"
+        period: "2019 – 2020"
+        highlights:
+          en:
+            - "Literature search and data analysis on housing and informality."
+  other_experience:
+    header:
+      en: "Additional Experience"
+    items:
+      en:
+        - "**Lecturer, Computational Neuroscience**, Universidad Católica Argentina, Behavioral Sciences program (2026 – present)."
+        - "**Adjunct Lecturer, Social Psychology**, Universidad Favaloro (2023 – 2025)."
+        - "**Quality Control Manager**, Further Languages (2020 – 2022): B2B client management, KPI dashboards and quality review of training programs."
+
+education:
+  primary:
+    - title:
+        en: "**MSc in Artificial Intelligence** (coursework completed, thesis in progress)"
+      institution:
+        en: "Universidad de San Andrés (UdeSA)"
+      period: "2025 – present"
+      details:
+        en:
+          - "Thesis: resting-state functional connectivity of language networks in autism (ABIDE I+II), with held-out data reserved for the final test."
+    - title:
+        en: "**Licenciatura in Psychology**, neuroscience track (5-year degree)"
+      institution:
+        en: "Universidad Favaloro"
+      period: "2018 – 2024"
+
+publications:
+  - text:
+      en: "*Fake news' cognitive effects in complex decision-making and political polarization: insights from Argentina.* Psicologia & Sociedade, 37, 2025. Peer-reviewed review article (co-author)."
+    url: "https://doi.org/10.1590/1807-0310/2025v37288378"
+  - text:
+      en: "Poster on health social marketing for COVID-19 prevention. Universidad de Buenos Aires (UBA) research congress, 2021 (co-author)."
+    url: "https://www.aacademica.org/000-012/330"
+  - text:
+      en: "Narrative review on bipolar disorder. Anuario de Investigaciones, UBA, vol. XXX, pp. 377-386 (first author)."
+  - text:
+      en: "Oral presentation, Congress of the Argentine Society for Research in Neuroscience (SAN), 2024."
+
+skills:
+  - category:
+      en: "**Research:**"
+    content:
+      en: "survey and evaluation design, systematic review, statistical analysis, scientific writing"
+  - category:
+      en: "**Data:**"
+    content:
+      en: "Python (Pandas, scikit-learn), SQL, Power BI, Excel, Git"
+  - category:
+      en: "**AI:**"
+    content:
+      en: "LLMs, AI agents, RAG, prompting"
+  - category:
+      en: "**Facilitation:**"
+    content:
+      en: "workshops for technical and non-technical audiences, university teaching, client communication"
+
+certifications:
+  - en: "AWS Certified AI Practitioner (2025)"
+  - en: "Data Science, Coder House (2023)"
+
+languages:
+  - language:
+      en: "**Spanish**"
+    level:
+      en: "Native"
+  - language:
+      en: "**English**"
+    level:
+      en: "C2 (Cambridge CPE)"
+  - language:
+      en: "**French**"
+    level:
+      en: "Basic"
